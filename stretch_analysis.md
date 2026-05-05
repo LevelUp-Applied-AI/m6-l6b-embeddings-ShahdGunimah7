@@ -1,0 +1,5 @@
+## Embedding Space Analysis
+
+In the word embedding visualization, words are clearly grouped based on their semantic categories such as sports, business, technology, emotions, and countries. For example, sports-related words like “football” and “basketball” appear close together, while business terms like “market” and “stock” form a separate cluster. Emotion words are also tightly grouped, showing strong semantic similarity. A few words appear slightly outside their clusters, likely because they have multiple meanings or are used in different contexts.
+
+In the document embedding visualization, articles are generally grouped by their BBC News categories. Sport articles form a clear cluster, while technology and business articles appear closer together, which makes sense because they often share related topics. Some overlap between categories is visible, especially between business and tech, indicating real-world connections between topics. A few articles appear between clusters, suggesting mixed or broader content. Overall, the visualizations show that embeddings successfully capture meaningful relationships between words and documents.
